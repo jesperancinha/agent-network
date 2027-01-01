@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "concurrently": "^9.2.1",
+    "concurrently": "^10.1.0",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.4",
