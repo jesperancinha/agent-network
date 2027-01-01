@@ -9,7 +9,7 @@
     "grandstack": "^0.1.7",
     "dotenv": "^17.2.3",
     "husky": ">=9",
-    "lint-staged": ">=16",
+    "lint-staged": ">=17",
     "prettier": "^3.7.4",
     "prettier-eslint-cli": "^8.0.1"
   },
